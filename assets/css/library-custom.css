@@ -1,0 +1,352 @@
+/* 
+  Custom Library Management System Styles
+  Place this file in: assets/css/library-custom.css
+*/
+
+body {
+  background: #f4f6f9;
+  color: #2c2c2c;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ============================================
+   NAVBAR STYLES
+   ============================================ */
+.navbar {
+  background: #2c3e50;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: #00bcd4 !important;
+  font-size: 1.5rem;
+}
+
+.nav-link {
+  color: #e0e0e0 !important;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #00bcd4 !important;
+}
+
+/* ============================================
+   PAGE TITLE SECTION
+   ============================================ */
+.page-title {
+  margin-top: 40px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.page-title h1 {
+  font-weight: 700;
+  color: #2c3e50;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.page-title p {
+  color: #555;
+  font-size: 1.1rem;
+}
+
+/* ============================================
+   CARD STYLES
+   ============================================ */
+.card {
+  border: none;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.card-header {
+  border-radius: 12px 12px 0 0;
+  background: linear-gradient(90deg, #0d6efd, #00bcd4);
+  color: #fff;
+  font-weight: 600;
+  padding: 1rem 1.5rem;
+  border-bottom: none;
+}
+
+.card-header h4 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+/* ============================================
+   TABLE STYLES
+   ============================================ */
+.table {
+  color: #2c2c2c;
+  background: #fff;
+  margin-bottom: 0;
+}
+
+.table thead {
+  background-color: #f1f3f5;
+  color: #0d6efd;
+}
+
+.table thead th {
+  border-bottom: 2px solid #dee2e6;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  padding: 1rem 0.75rem;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.table tbody tr:hover {
+  background-color: #e3f2fd;
+  transition: background 0.3s ease;
+}
+
+.table tbody td {
+  vertical-align: middle;
+  padding: 0.85rem 0.75rem;
+}
+
+/* ============================================
+   BUTTON STYLES
+   ============================================ */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.action-buttons .btn-sm {
+  border-radius: 4px;
+  padding: 6px 16px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  min-width: 70px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.btn-info {
+  background-color: #17a2b8;
+  border: none;
+  color: #fff;
+}
+
+.btn-info:hover {
+  background-color: #138496;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(23, 162, 184, 0.3);
+}
+
+.btn-warning {
+  background-color: #ffc107;
+  border: none;
+  color: #212529;
+}
+
+.btn-warning:hover {
+  background-color: #e0a800;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(255, 193, 7, 0.3);
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border: none;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.3);
+}
+
+.btn-success {
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-weight: 500;
+  background-color: #28a745;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+}
+
+.btn-secondary {
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(108, 117, 125, 0.3);
+}
+
+/* ============================================
+   FORM STYLES
+   ============================================ */
+.form-label {
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.form-control,
+.form-select {
+  border-radius: 6px;
+  border: 1px solid #ced4da;
+  padding: 0.6rem 0.75rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #00bcd4;
+  box-shadow: 0 0 0 0.2rem rgba(0, 188, 212, 0.25);
+}
+
+/* ============================================
+   ALERT STYLES
+   ============================================ */
+.alert {
+  border-radius: 8px;
+  border: none;
+  padding: 1rem 1.25rem;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+.text-muted {
+  color: #6c757d !important;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #6c757d;
+}
+
+.empty-state i {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+@media (max-width: 768px) {
+  .page-title h1 {
+    font-size: 2rem;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-buttons .btn-sm {
+    width: 100%;
+  }
+
+  .table {
+    font-size: 0.9rem;
+  }
+}
+/* === Staff Page Styling === */
+
+/* Global dark text theme */
+body {
+  background-color: #0b0b0b;
+  color: #e0e0e0;
+}
+
+/* Cyan accent for titles and links */
+.text-cyan {
+  color: #00e5ff !important;
+}
+
+/* Card customization */
+.card.bg-dark {
+  background-color: rgba(20, 20, 20, 0.9);
+  border-radius: 12px;
+  border: 1px solid rgba(0, 229, 255, 0.15);
+}
+
+/* Cyan header */
+.bg-cyan {
+  background-color: #00e5ff !important;
+}
+
+.border-cyan {
+  border: 1px solid #00e5ff !important;
+}
+
+/* Table */
+.table-dark {
+  background-color: transparent;
+  border-color: rgba(255,255,255,0.1);
+}
+
+.table-dark tbody tr:hover {
+  background-color: rgba(0,229,255,0.08);
+  transition: background 0.2s ease-in-out;
+}
+
+/* Buttons */
+.btn-outline-info {
+  border-color: #00e5ff;
+  color: #00e5ff;
+}
+
+.btn-outline-info:hover {
+  background-color: #00e5ff;
+  color: #000;
+}
+
+.btn-outline-warning:hover {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+/* Add button */
+.btn-dark.border-cyan:hover {
+  background-color: #00e5ff;
+  color: #000;
+}
